@@ -1,0 +1,21 @@
+collect_support_task:
+  description: >
+    The customer has provided order ID: {order_id}.
+    Confirm the order and ask for issue details.
+  expected_output: >
+    A valid order ID.
+  agent: order_support_agent
+
+refund_task:
+  description: >
+    Analyze the order issue and explain the resolution.
+  expected_output: >
+    A clear explanation of the order resolution.
+  agent: refund_agent
+
+feedback_task:
+  description: >
+    Ask the customer for feedback on the support experience.
+  expected_output: >
+    Customer feedback message.
+  agent: feedback_agent
