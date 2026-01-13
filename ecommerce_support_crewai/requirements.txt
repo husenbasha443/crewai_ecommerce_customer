@@ -12,3 +12,4 @@ pydantic
 ipykernel
 streamlit
 google.generativeai
+google-genai
